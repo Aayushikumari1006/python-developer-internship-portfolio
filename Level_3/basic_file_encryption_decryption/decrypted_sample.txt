@@ -1,0 +1,36 @@
+==========================================================
+           CONFIDENTIAL COMPANY DOCUMENT
+==========================================================
+
+Company       : Codveda Technologies
+Department    : Information Technology
+Project       : File Encryption & Decryption
+Prepared By   : Aayushi Kumari
+Date          : 22-07-2026
+
+----------------------------------------------------------
+
+Employee Information
+
+Name          : John Doe
+Employee ID   : EMP1025
+Designation   : Software Engineer
+Department    : Research and Development
+
+----------------------------------------------------------
+
+Confidential Notes
+
+This document contains confidential company information
+intended only for authorized personnel.
+
+Unauthorized copying, distribution, or disclosure of this
+document is strictly prohibited.
+
+This file is used to demonstrate file encryption and
+decryption using the Fernet symmetric encryption algorithm
+implemented in Python.
+
+----------------------------------------------------------
+
+End of Document
